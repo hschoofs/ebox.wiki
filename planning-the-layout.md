@@ -1,6 +1,6 @@
-getting an overview of the components:
+# getting an overview of the components:
 
 ![layout](https://github.com/hschoofs/ebox/blob/master/Images/layout.jpg)
 
-creating a 3D model:
+## creating a 3D model:
 
