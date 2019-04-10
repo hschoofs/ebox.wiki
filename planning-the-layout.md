@@ -1,5 +1,3 @@
 getting an overview of the components:
 
-
-[](../raw/master/images/layout.jpg)
-[](images/layout.jpg)
+![layout](https://github.com/hschoofs/ebox/blob/master/Images/layout.jpg)
