@@ -1,5 +1,5 @@
 getting an overview of the components:
 
 
-![](../raw/master/images/layout.jpg)
-![](images/layout.jpg)
+[](../raw/master/images/layout.jpg)
+[](images/layout.jpg)
