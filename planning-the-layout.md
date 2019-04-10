@@ -4,3 +4,5 @@
 
 ## creating a 3D model:
 
+
+[2. preparing the box](https://github.com/hschoofs/ebox/wiki/preparing-the-box)
